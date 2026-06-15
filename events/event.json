@@ -1,0 +1,16 @@
+{
+  "httpMethod": "GET",
+  "path": "/hello",
+  "headers": {
+    "Accept": "application/json",
+    "Host": "api-id.execute-api.region.amazonaws.com"
+  },
+  "queryStringParameters": null,
+  "pathParameters": null,
+  "body": null,
+  "isBase64Encoded": false,
+  "requestContext": {
+    "stage": "Prod",
+    "requestId": "unique-request-id"
+  }
+}
